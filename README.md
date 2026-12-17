@@ -6,11 +6,10 @@
 
 Everyone has dreamed they were already at work — then woken up late.
 This entry turns that painfully relatable moment into the perfect
-excuse: you didn't oversleep, you worked a whole dream shift, and
-now even your subconscious is invoicing for overtime.
-
-One short text to the boss, under 25 words, funny because it's true
-and original because nobody else is billing their dreams.
+excuse: you didn't oversleep, you worked a whole dream shift, and now
+even your subconscious is invoicing for overtime. One short text to
+the boss, funny because it's true and original because nobody else
+is billing their dreams.
 
 ## The entry
 
@@ -22,11 +21,11 @@ and original because nobody else is billing their dreams.
 python3 main.py
 ```
 
-Prints the line to stdout and, when `/output` exists, writes it to
-`/output/entry.txt` (UTF-8, 1–180 characters). The program validates
-the character limit, the under-25-word limit, and the one-line rule
-before printing, so a malformed edit fails loudly instead of
-silently submitting a broken entry.
+Prints the entry to stdout and writes it to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR` when set, otherwise `/output/entry.txt` when
+that directory exists (UTF-8, 1–180 characters, one line). The
+program validates the character limit, the one-line rule, and the
+word count before printing.
 
 ## License
 
